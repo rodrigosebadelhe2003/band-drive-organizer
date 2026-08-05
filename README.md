@@ -1,1 +1,9 @@
-# band-drive-organizer
+band-drive-organizer/
+│
+├── docs/
+├── prompts/
+├── src/
+├── tests/
+├── .gitignore
+├── README.md
+└── LICENSE
