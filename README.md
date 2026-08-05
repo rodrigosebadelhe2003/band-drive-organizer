@@ -1,5 +1,5 @@
 band-drive-organizer/
-
+│
 ├── docs/
 ├── prompts/
 ├── src/
